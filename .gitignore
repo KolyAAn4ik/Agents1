@@ -1,0 +1,97 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===== Виртуальные окружения =====
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.python-version
+
+# ===== Инструменты разработки =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+
+# ===== IDE / редакторы =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Логи и трассы (результаты запусков) =====
+*.log
+logs/
+traces/
+*.trace
+trace_*.json
+trace_*.csv
+
+# ===== Результаты экспериментов ЛР2–ЛР4 =====
+results/
+experiments/
+*.png
+*.svg
+*.pdf
+!docs/**/*.pdf
+
+# ===== Данные и временные файлы =====
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+
+# ===== Секреты и локальные конфиги =====
+.env
+.env.*
+!.env.example
+secrets.json
+*.key
+*.pem
+
+# ===== Прочее =====
+*.cache
+.cache/
